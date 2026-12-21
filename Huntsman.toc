@@ -1,0 +1,48 @@
+## Interface: 16001
+# Interface 16001 = WoW: Forever 1.60.1 (live build 1.60.1.71037, Nov 20 2026; also
+# confirmed in game on build 70938). If a Forever patch bumps the version (e.g. 1.60.2 -> 16002),
+# update the number above, or tick "Load out of date AddOns" on the character-select AddOns screen.
+# Run  /dump select(4, GetBuildInfo())  in game to see the current interface number.
+# When files are added to this list, fully restart the game: /reload does not load new files.
+## Title: Huntsman
+## Notes: All-in-one Hunter helper for WoW: Forever. Quiet by default and silent on other classes. /huntsman
+## Author: Raxxiety
+## Version: 0.5.30
+## X-Website: https://www.twitch.tv/raxxiety
+## X-Build: 1.60.1.71037
+## SavedVariables: HuntsmanDB
+## SavedVariablesPerCharacter: HuntsmanCharDB
+## X-License: GPL-3.0 (see LICENSE and THIRD_PARTY)
+
+Compat.lua
+Libs\RaxxTour-1.0\RaxxTour-1.0.lua
+Libs\RaxxRanks-1.0\RaxxRanks-1.0.lua
+Base.lua
+Data.lua
+Changelog.lua
+Commands.lua
+UI.lua
+MinimapButton.lua
+Modules\Feed.lua
+Modules\PetBar.lua
+Modules\Range.lua
+Modules\AutoShot.lua
+Modules\Hawks.lua
+Modules\Ammo.lua
+Modules\Aspects.lua
+Modules\Traps.lua
+Modules\Stings.lua
+Modules\Tranq.lua
+Modules\Threat.lua
+Modules\PetHub.lua
+Modules\Speed.lua
+TameData.lua
+Modules\TameInfo.lua
+Stable.lua
+PetTrainingData.lua
+Modules\Training.lua
+Options.lua
+Tutorial\HunterSteps.lua
+Tutorial\HunterContent.lua
+Tour.lua
+Core.lua
